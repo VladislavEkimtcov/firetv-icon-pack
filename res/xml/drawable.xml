@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item drawable="alexa_smarthome" />
+    <item drawable="amazon_launcher" />
+    <item drawable="amazon_quicksettings" />
+    <item drawable="prime_video" />
+    <item drawable="instagram" />
+    <item drawable="smarttube" />
+    <item drawable="acrylic_weather" />
+    <item drawable="broadsheet" />
+</resources>

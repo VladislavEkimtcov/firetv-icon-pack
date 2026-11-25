@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Alexa Smart Home -->
+    <item component="ComponentInfo{com.amazon.smarthomemapviewapp/com.amazon.smarthomemapviewapp.SmartHomeActivity}" drawable="alexa_smarthome" />
+    <item component="ComponentInfo{com.amazon.smarthomemapviewapp/com.amazon.smarthomemapviewapp.MainActivity}" drawable="alexa_smarthome" />
+
+    <!-- Amazon Fire TV Home / Launcher -->
+    <item component="ComponentInfo{com.amazon.tv.launcher/com.amazon.tv.launcher.ui.HomeActivity_vNext}" drawable="amazon_launcher" />
+    <item component="ComponentInfo{com.amazon.tv.launcher/com.amazon.tv.launcher.ui.HomeActivity}" drawable="amazon_launcher" />
+
+    <!-- Amazon Quick Settings -->
+    <item component="ComponentInfo{com.amazon.tv.quicksettings_ui/com.amazon.tv.quicksettings_ui.MainActivity}" drawable="amazon_quicksettings" />
+
+    <!-- Prime Video -->
+    <item component="ComponentInfo{com.amazon.firebat/com.amazon.pyrocore.IgnitionActivity}" drawable="prime_video" />
+    <item component="ComponentInfo{com.amazon.firebat/com.amazon.firebatplatformsupport.tvinput.FirebatTifSetupActivity}" drawable="prime_video" />
+    <item component="ComponentInfo{com.amazon.avod/com.amazon.avod.client.activity.HomeScreenActivity}" drawable="prime_video" />
+
+    <!-- Instagram -->
+    <item component="ComponentInfo{com.instagram.airwave/com.instagram.airwave.AirwaveMainActivity}" drawable="instagram" />
+    <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.MainActivity}" drawable="instagram" />
+
+    <!-- SmartTube -->
+    <item component="ComponentInfo{org.smarttube.stable/com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity}" drawable="smarttube" />
+    <item component="ComponentInfo{org.smarttube.beta/com.liskovsoft.smartyoutubetv2.tv.ui.main.SplashActivity}" drawable="smarttube" />
+
+    <!-- Acrylic Weather -->
+    <item component="ComponentInfo{io.github.vladislavekimtcov.acrylicweather/io.github.vladislavekimtcov.acrylicweather.MainActivity}" drawable="acrylic_weather" />
+
+    <!-- Broadsheet -->
+    <item component="ComponentInfo{io.github.vladislavekimtcov.broadsheet/io.github.vladislavekimtcov.broadsheet.MainActivity}" drawable="broadsheet" />
+</resources>
