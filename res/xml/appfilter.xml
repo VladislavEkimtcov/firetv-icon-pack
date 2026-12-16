@@ -29,4 +29,7 @@
 
     <!-- Broadsheet -->
     <item component="ComponentInfo{io.github.vladislavekimtcov.broadsheet/io.github.vladislavekimtcov.broadsheet.MainActivity}" drawable="broadsheet" />
+
+    <!-- FireTV Vizio Controls -->
+    <item component="ComponentInfo{io.github.vladislavekimtcov.vizioir/io.github.vladislavekimtcov.vizioir.Main}" drawable="vizio_controls" />
 </resources>

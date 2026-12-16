@@ -14,6 +14,7 @@ Designed specifically for 1080p and 4K displays where default system bitmap icon
 - **SmartTube** (`org.smarttube.stable`, `org.smarttube.beta`)
 - **Acrylic Weather** (`io.github.vladislavekimtcov.acrylicweather`)
 - **Broadsheet** (`io.github.vladislavekimtcov.broadsheet`)
+- **FireTV Vizio Controls** (`io.github.vladislavekimtcov.vizioir`)
 
 ## Architecture & Compatibility
 

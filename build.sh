@@ -4,8 +4,8 @@ set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
 
 MIN_SDK=25
-VERSION_CODE=1
-VERSION_NAME=1.0.0
+VERSION_CODE=3
+VERSION_NAME=1.2.0
 
 SDK=${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}
 if [[ -z $SDK ]]; then
